@@ -1,26 +1,44 @@
 ```
 Author: hellovuong
 Branch: hw_1
-Commit: 648d24774ae136643313f31ae6ca66bc0f13e57a
+Commit: 7da24ef3bb8c760d2811780561515a2fc727f90e
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
 |---|---|---|:---:|
 | Example homework | Example task | Ls output test | ✅ |
 |  | Copy of the example (fill me) | Ls output test | ✅ |
-| Homework 1 | Print hello world | Build binary | ❌ |
+| Homework 1 | Print hello world | Build binary | ✅ |
+|  |  | Output is correct | ❌ |
 
 # Encountered errors
 
-<details><summary><b>Homework 1 | Print hello world | Build binary</b></summary>
+<details><summary><b>Homework 1 | Print hello world | Output is correct</b></summary>
 
 
-**`Status code`** 1
+**`Status code`** 13
 
-**`stderr`**
-```css
-cc1plus: fatal error: hello.cpp: No such file or directory
-compilation terminated.
+**`Input`**
+```
+./hello
+```
+
+**`Output mismatch`**
+```diff
+--- Actual output
+
++++ Expected output
+
+@@ -1 +1 @@
+
+-Hello world!
++Hello World!
+
+```
+
+**`stdout`**
+```
+Hello world! 
 
 ```
 
