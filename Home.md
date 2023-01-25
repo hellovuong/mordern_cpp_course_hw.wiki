@@ -1,7 +1,7 @@
 ```
 Author: hellovuong
 Branch: hw4
-Commit: 3228d878c0208ed1b9623ecc9eb34cf3e061d15b
+Commit: d3238a5445492054e2fa95c2c3342c5bc81c31fd
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -34,19 +34,39 @@ Commit: 3228d878c0208ed1b9623ecc9eb34cf3e061d15b
 
 **`stderr`**
 ```css
-CMake Error at CMakeLists.txt:26:
-  Parse error.  Expected a newline, got identifier with text
-  "add_subdirectory".
-
-
-gmake: *** [Makefile:716: cmake_check_build_system] Error 1
+/tmp/homework_checker/no_strings_attached_495826485ff341af8c28f5114c2b8dea/validation_tests/test_string_split.cpp:2:10: fatal error: no_strings_attached/string_split.h: No such file or directory
+    2 | #include <no_strings_attached/string_split.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:76: validation_tests/CMakeFiles/validation_tests.dir/test_string_split.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+/tmp/homework_checker/no_strings_attached_495826485ff341af8c28f5114c2b8dea/validation_tests/test_string_trim.cpp:2:10: fatal error: no_strings_attached/string_trim.h: No such file or directory
+    2 | #include <no_strings_attached/string_trim.h>
+      |          ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+compilation terminated.
+gmake[2]: *** [validation_tests/CMakeFiles/validation_tests.dir/build.make:90: validation_tests/CMakeFiles/validation_tests.dir/test_string_trim.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:1205: validation_tests/CMakeFiles/validation_tests.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2
 
 ```
 
 **`stdout`**
 ```
--- Configuring incomplete, errors occurred!
-See also "/tmp/homework_checker/no_strings_attached_495826485ff341af8c28f5114c2b8dea/build/CMakeFiles/CMakeOutput.log".
+-- CMAKE_BUILD_TYPE: Release
+-- Configuring done
+-- Generating done
+-- Build files have been written to: /tmp/homework_checker/no_strings_attached_495826485ff341af8c28f5114c2b8dea/build
+[ 13%] Built target tools
+[ 22%] Built target gtest
+[ 31%] Built target trim_strings
+[ 40%] Built target split_strings
+[ 50%] Built target gmock
+[ 59%] Built target gtest_main
+[ 68%] Built target gmock_main
+[ 77%] Built target trim_string_test
+[ 81%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_split.cpp.o
+[ 90%] Built target split_string_test
+[ 95%] Building CXX object validation_tests/CMakeFiles/validation_tests.dir/test_string_trim.cpp.o
 
 ```
 
